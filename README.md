@@ -1,4 +1,4 @@
-﻿# LineupDB
+# LineupDB
 
 Web app com mapas interativos de Counter-Strike, onde o jogador poderá
 clicar em pontos do mapa e ver como executar cada granada.
